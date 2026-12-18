@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Currency Converter</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<main oninput="convert()">
+  <h1>Currency Converter</h1>
+  <h2>Check live rates, set rate alerts, receive notifications and more.</h2>
+  <section>
+    <article>
+      <label>Amount</label>
+      <div>
+        <img id="fromFlag" alt="">
+        <select id="from">
+          <option>SGD</option><option>USD</option><option>EUR</option><option>GBP</option>
+          <option>JPY</option><option>CNY</option><option>RUB</option><option>KGS</option>
+          <option>KZT</option><option>TRY</option><option>CAD</option><option>AUD</option>
+        </select>
+        <input id="amount" value="1000.00" inputmode="decimal">
+      </div>
+    </article>
+    <button id="swap"></button>
+    <article>
+      <label>Converted Amount</label>
+      <div>
+        <img id="toFlag" alt="">
+        <select id="to"></select>
+        <input id="result" readonly>
+      </div>
+    </article>
+  </section>
+  <footer>
+    <p>Indicative Exchange Rate</p>
+    <b id="info"></b>
+  </footer>
+</main>
+<script src="script.js"></script>
